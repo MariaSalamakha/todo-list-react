@@ -1,0 +1,40 @@
+.container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+.app {
+    background-color: lightgray;
+    min-height: 100vh;
+}
+body {
+    margin: 0px;
+}
+.btn-add {
+  background: #65aa06;
+  margin-top: 5px;
+}
+
+.btn-delete {
+  background: #d30100;
+  margin-bottom: 5px;
+}
+
+.btn {
+padding: 10px;
+margin: 10px;
+border: none;
+width: 30%;
+color: white;
+font-size: 16px;
+font-family: 'Montserrat', sans-serif;
+}
+input {
+    width: 20%;
+    border: none;
+    padding: 10px;
+}
+.crossed {
+    text-decoration: line-through 2px red;
+    background-color: #f0f0f0;
+}
