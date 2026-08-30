@@ -1,4 +1,4 @@
-# To-Do List (React)
+# To-Do List
 
 A simple to-do list app built with React class components, as a course exercise. It lets you type a task, add it to the list, and mark it as done.
 
